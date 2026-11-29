@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import NotrosListContainer from "../Nosotros/NosotrosListContainer";
+//import NotrosListContainer from "../Nosotros/NosotrosListContainer";
 import estilo from "./Footer.module.css";
 
 const Footer = () => {
@@ -17,7 +17,7 @@ const Footer = () => {
             <li>Ciudad 2</li>
             <li>Ciudad 3</li>
         </ul>
-        <NotrosListContainer/>
+        {/*<NotrosListContainer/>*/}
     </div>
     
     )
