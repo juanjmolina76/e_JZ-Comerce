@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { collection, getDocs } from "firebase/firestore";
 import { db } from "../../firebase/config.js";
+import ListadoSimple from "../Paginacion/Paginacion.jsx";
 
 const Productos = () => {
   const [productos, setProductos] = useState([]);
@@ -56,7 +57,14 @@ const Productos = () => {
           ))
         )}
       </div>
+<ListadoSimple productos={productos}
+  />
+
     </div>
+
+
+
+
   );
 };
 
