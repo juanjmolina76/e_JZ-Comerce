@@ -29,7 +29,7 @@ const manejarCambio = (evento) => {
 
 
         { /* Barra de busqueda */}
-        <form
+        <form className={estilo.Buscador}
         onSubmit= {(evento) => evento.preventDefault()}>
         <input
           type="text"

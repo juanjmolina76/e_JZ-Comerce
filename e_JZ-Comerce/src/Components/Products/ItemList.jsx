@@ -1,6 +1,7 @@
 import Item from './Item';
-import ListadoSimple from '../Paginacion/Paginacion';
+
 import { usePaginacionSimple } from '../../hooks/usePaginacion';
+import estilo from './ItemList.module.css'
 
 const ItemList = ({productos}) => {
     const{
@@ -14,9 +15,10 @@ const ItemList = ({productos}) => {
         } = usePaginacionSimple(productos, 4);
     
     return (
-        <div>
+        <div className={estilo.contenedorListado}>
             <p>Página {paginaActual} de {totalPaginas}</p>
-        <div>   
+            
+        <div className={estilo.listado}>   
             {productosVisibles.map(producto => (
                 <Item key={producto.id} {...producto} />
             ))}

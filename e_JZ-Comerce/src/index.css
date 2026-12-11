@@ -4,14 +4,34 @@
 
 #root {
   background-color: #ffff00;
-  margin: 0 auto;
-  text-align: center;
+  /*margin: 0 auto;
+  text-align: center;*/
+  /*
   display: flex;
-  
+  padding: 10px;
+
   flex-direction: column;
   box-sizing: border-box;
-  /*flex-flow: row nowrap;*/
-
-  
+  flex-flow: row nowrap;
+*/
 }
 
+
+
+
+/*
+body {
+  display: grid;
+  align-content: stretch;
+  grid-template-areas: 
+  "header header header header"
+  "nav  nav  nav  nav"
+  "main main main main"
+  "main main main main"
+  "main main main main"
+  "footer footer footer footer"
+  ;
+  margin: 8px;
+  
+}
+*/

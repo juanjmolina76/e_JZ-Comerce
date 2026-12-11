@@ -1,0 +1,45 @@
+
+
+.ContenedorGeneral {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 10px;  
+    align-items: center;    
+}
+
+.imagen {
+    padding: 2px;
+    background: rgb(172, 9, 9);
+
+}
+
+main {
+    background: grey;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+   
+    text-align: center;
+}
+
+
+/*
+
+header {
+    grid-area: header;
+
+}
+
+Nav {
+    grid-area: Nav;
+}
+
+main {
+    grid-area: main;
+}
+
+footer {
+
+    grid-area: Footer;
+}
+    */

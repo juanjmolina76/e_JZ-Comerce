@@ -1,5 +1,13 @@
 .headerContainer{
     background-color: yellow;
     position: sticky;
-    top: 0;
+    /*top: 0;*/
+    display: flex;
+    align-items: center;
+    flex-flow: row nowrap;
+
+}
+.Buscador{
+    padding: 10px;
+
 }

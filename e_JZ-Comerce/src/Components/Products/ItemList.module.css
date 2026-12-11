@@ -1,0 +1,16 @@
+.contenedorListado {
+
+    background: green;
+    display: grid;
+    text-align: center;
+    
+   
+}
+
+
+.listado{
+  padding: 15px;
+  display: grid;
+  grid-template-columns: repeat(4 , 1fr);
+  gap: 20px;
+}
