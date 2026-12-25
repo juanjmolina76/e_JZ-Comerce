@@ -1,5 +1,6 @@
 * {
  font-family: 'Monserrat', sans-serif;
+ font-size: 0.95rem;
 }
 
 #root {
@@ -19,19 +20,6 @@
 
 
 
-/*
-body {
-  display: grid;
-  align-content: stretch;
-  grid-template-areas: 
-  "header header header header"
-  "nav  nav  nav  nav"
-  "main main main main"
-  "main main main main"
-  "main main main main"
-  "footer footer footer footer"
-  ;
-  margin: 8px;
-  
-}
-*/
+
+
+

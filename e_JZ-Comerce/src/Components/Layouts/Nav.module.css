@@ -44,8 +44,6 @@ span {
     @media (461px <= width <= 768px){
 	.nav ul{
 		background:rgb(207, 230, 7);
-        /*flex-direction: row;
-        font-size: 1rem;*/
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         column-gap: 2rem;

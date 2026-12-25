@@ -48,6 +48,7 @@ const manejarCambio = (evento) => {
 
         </form>
         <Nav/>
+        <p id="arriba"></p>
     </div>
   )
 }

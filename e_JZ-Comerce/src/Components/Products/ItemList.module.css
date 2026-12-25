@@ -4,7 +4,6 @@
     display: grid;
     text-align: center;
     
-   
 }
 
 
@@ -13,4 +12,28 @@
   display: grid;
   grid-template-columns: repeat(4 , 1fr);
   gap: 20px;
+
+}
+
+
+@media (100px <= width <= 460px){ 
+	.listado{
+		grid-template-columns: 1fr;
+        place-content: center;
+        place-items: center;
+	}
+}
+
+    @media (461px <= width <= 768px){
+	.listado{
+        grid-template-columns: 1fr 1fr;
+        
+	}
+}
+
+@media (769px <= width){
+	.listado{
+		
+    
+	}
 }
