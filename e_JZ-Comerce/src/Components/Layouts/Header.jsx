@@ -23,11 +23,10 @@ const manejarCambio = (evento) => {
 
 
   return (
+    <div>
+  <Nav/>
     <div className={estilo.headerContainer}>
         <p>Header</p>
-
-
-
         { /* Barra de busqueda */}
         <form className={estilo.Buscador}
         onSubmit= {(evento) => evento.preventDefault()}>
@@ -47,8 +46,9 @@ const manejarCambio = (evento) => {
         )}
 
         </form>
-        <Nav/>
+      
         <p id="arriba"></p>
+    </div>
     </div>
   )
 }
