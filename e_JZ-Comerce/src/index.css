@@ -1,12 +1,22 @@
 * {
- font-family: 'Monserrat', sans-serif;
+ /*font-family: 'Monserrat', sans-serif;*/
+ font-family: var(--font-body);
  font-size: 0.95rem;
 }
 
 #root {
   background-color: #ffff00;
+  /* Paleta Neutra premium */
+  --clr-bg: #ffffff;
+  --clr-border: #e9ecef;
+  --clr-text: #0f172a;
+
+  /* Tipografia Moderna */
+  --font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-sefif;
 
 }
+
 
 
 

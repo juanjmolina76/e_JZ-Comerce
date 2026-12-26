@@ -23,7 +23,7 @@ const manejarCambio = (evento) => {
 
 
   return (
-    <div>
+    <div className={estilo.ContenedorEncabezado}>
   <Nav/>
     <div className={estilo.headerContainer}>
         <p>Header</p>
