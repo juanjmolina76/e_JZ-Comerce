@@ -3,11 +3,13 @@ display: flex;
 margin: auto 3em;
 margin-bottom: 1em;
 margin-top: 1em;
+max-width: fit-content;
+text-align: start;
 
-flex-direction: row;
-flex-wrap: wrap;
-align-content: center;
-justify-content: space-between;
+flex-direction: column;
+flex-wrap: nowrap;
+align-content: start;
+justify-content: start;
 padding: 20px;
 background-color: rgb(134, 101, 101);
 border-radius:  10px;

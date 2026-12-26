@@ -1,5 +1,6 @@
 import { useCarrito } from '../Context/CarritoContext';
 import estilo from '../Components/Products/Items.module.css';
+import Stilo from '../../src/Components/Products/ItemList.module.css'
 
 const Carrito = () => {
     const { carrito, 
@@ -26,6 +27,7 @@ const Carrito = () => {
     return (
         <>
             <h1>Carrito de Compras</h1>
+            <div className={Stilo.listado}>
             {carrito.map(item => (
                 <div key={item.id} className={estilo.item} >
                 {item.imagen && <img src={item.imagen} alt={item.nombre} width="60" />}
@@ -66,17 +68,14 @@ const Carrito = () => {
                     </svg>
                 </button>
         </div>
-
-
         </div>
-
-
-
-
+        
             ))}
+            </div>
             <hr />
             <h3>Total a pagar: $ {cobroTotal().toFixed(2)}</h3>
-            <button onClick={vaciarCarrito}>Vaciar Carrito</button>
+                <button onClick={vaciarCarrito}>Vaciar Carrito</button>
+            
             <hr />
         </>
     );

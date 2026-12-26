@@ -2,6 +2,7 @@
 display: flex;
 gap: 0.1rem;
 place-items: center;
+max-width: fit-content;
 position: relative;
 
 flex-direction: column;
